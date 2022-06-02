@@ -8,3 +8,6 @@ The node does the following
 > * Transforms the PointCloud2 data from both the LiDAR sensor's frame (vlp16_port and vlp16_starboard) to the frame lying between both the LiDAR sensors(vlp16_merged)
 > *  Concatenates the transformed PointCLoud2 data to a single merged point cloud
 > * Publishes the merged PointCloud2 data
+
+# Result
+The blind spots are eliminated from the point cloud.
