@@ -10,4 +10,7 @@ The node does the following
 > * Publishes the merged PointCloud2 data
 
 # Result
-The blind spots are eliminated from the point cloud.
+The blind spots are eliminated from the point cloud
+![ns1_merged_1](https://user-images.githubusercontent.com/93235350/171749127-98467ed9-4f37-49f8-88f3-eea1a2946a54.png)
+![ns2_merged_1](https://user-images.githubusercontent.com/93235350/171749128-d08ac902-94ca-403e-b21f-cfdcc9988d4e.png)
+.
